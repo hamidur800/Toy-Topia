@@ -183,7 +183,7 @@ function Home() {
                 {
                   name: "Jannatul Mim",
                   quote:
-                    "Safe materials আর age-wise categories থাকায় shopping করা খুব সহজ হয়েছে।",
+                    "Safe materials আর Filtering functionality থাকায় shopping করা খুব সহজ হয়েছে।",
                 },
                 {
                   name: "Tanvir Islam",
